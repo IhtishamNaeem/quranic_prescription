@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Quranic Prescription</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #006d5b; /* Deep Teal - Healing */
+            --secondary: #e0f2f1; /* Soft Mint - Calm */
+            --accent: #d4af37; /* Gold - Divine */
+            --text-main: #333333;
+            --text-light: #666666;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #f0f4f4;
+            margin: 0;
+            padding: 20px;
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Mobile Friendly Container */
+        .container {
+            max-width: 500px; /* Optimized for mobile view */
+            margin: 0 auto;
+        }
+
+        .page {
+            background-color: var(--white);
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            position: relative;
+            overflow: hidden;
+            page-break-after: always;
+        }
+
+        .page:last-child {
+            page-break-after: auto;
+        }
+
+        /* Cover Page */
+        .cover-page {
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary) 0%, #004d40 100%);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 600px;
+            border: 4px solid var(--accent);
+        }
+
+        .cover-icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5em;
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+
+        .bangla-title {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .tagline {
+            background: rgba(255,255,255,0.1);
+            padding: 10px 20px;
+            border-radius: 50px;
+            border: 1px solid rgba(255,255,255,0.3);
+            font-size: 0.9em;
+            display: inline-block;
+        }
+
+        /* Introduction */
+        .intro-box {
+            background-color: var(--secondary);
+            border-left: 4px solid var(--primary);
+            padding: 15px;
+            font-style: italic;
+            color: #004d40;
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+
+        /* Prescription Card */
+        .rx-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            padding: 20px;
+            position: relative;
+            background: #fff;
+            page-break-inside: avoid;
+        }
+
+        .rx-header {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+
+        .problem-badge {
+            background: #ffebee;
+            color: #c62828;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            display: inline-block;
+        }
+
+        .problem-title {
+            font-size: 1.1em;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .verse-box {
+            background: linear-gradient(to right, var(--secondary), #fff);
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 3px solid var(--accent);
+            margin: 15px 0;
+        }
+
+        .verse-text {
+            font-family: 'Playfair Display', serif; /* Or keep Hind Siliguri for Bangla */
+            font-size: 1.1em;
+            font-weight: 600;
+            color: var(--primary);
+            font-style: italic;
+        }
+
+        .ref {
+            display: block;
+            text-align: right;
+            font-size: 0.75em;
+            color: var(--text-light);
+            margin-top: 5px;
+        }
+
+        .healing-note {
+            font-size: 0.95em;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        .icon { margin-right: 8px; }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #999;
+            font-size: 0.8em;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        .social-links a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 5px;
+            font-weight: 600;
+        }
+
+        @media print {
+            body { background: #fff; padding: 0; }
+            .container { max-width: 100%; margin: 0; }
+            .page { box-shadow: none; border: 1px solid #eee; margin-bottom: 0; padding: 40px; }
+            .cover-page { -webkit-print-color-adjust: exact; print-color-adjust: exact; color: white !important; }
+            .problem-badge { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .verse-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="page cover-page">
+        <div class="cover-icon">💊✨</div>
+        <h1>THE QURANIC<br>PRESCRIPTION</h1>
+        <div class="bangla-title">মনের ১০টি অসুখের জন্য আল্লাহর ১০টি চিঠি</div>
+        <div class="tagline">"ফার্মেসির ওষুধ শরীরের জন্য, আর এই প্রেসক্রিপশন রুহের জন্য।"</div>
+        
+        <div style="margin-top: 60px; font-size: 0.9em; opacity: 0.8;">
+            PRESCRIBED BY<br>
+            <strong style="font-size: 1.2em;">ইহতিশামুল হক নাঈম</strong><br>
+            AI Engineer & Islamic Scholar
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="intro-box">
+            "পৃথিবীর কোনো ডাক্তার আপনার মনের সব খবর জানে না, কিন্তু যিনি এই মন বানিয়েছেন—তিনি জানেন। এই ১০টি আয়াত শুধু পড়ার জন্য নয়, এগুলো আপনার ব্যথানাশক (Painkiller) হিসেবে ব্যবহার করার জন্য।"
+        </div>
+
+        <div class="rx-card">
+            <span class="problem-badge">⚠️ সমস্যা ০১</span>
+            <div class="problem-title">যখন মনে হয় কেউ আপনাকে ভালোবাসে না (Unloved)</div>
+            
+            <div class="verse-box">
+                <span class="verse-text">"তোমার রব তোমাকে ছেড়ে যাননি এবং তিনি তোমার প্রতি অসন্তুষ্টও নন।"</span>
+                <span class="ref">— সূরা আদ-দুহা: ৩</span>
+            </div>
+
+            <div class="healing-note">
+                <strong>💊 প্রেসক্রিপশন:</strong> যখনই মনে হবে আপনি একা, এই আয়াতটি পড়ুন। আল্লাহ এই কথাটি রাসুল (সা.)-কে তাঁর সবচেয়ে কষ্টের সময়ে বলেছিলেন। আজ তিনি একই কথা আপনাকেও বলছেন। আপনি পরিত্যক্ত নন, আপনি সংরক্ষিত।
+            </div>
+        </div>
+
+        <div class="rx-card">
+            <span class="problem-badge">⚠️ সমস্যা ০২</span>
+            <div class="problem-title">ভবিষ্যৎ নিয়ে অতিরিক্ত দুশ্চিন্তা (Anxiety)</div>
+            
+            <div class="verse-box">
+                <span class="verse-text">"আর আল্লাহই মুমিনদের জন্য যথেষ্ট।" ... "শয়তান তোমাদের দরিদ্রতার ভয় দেখায়..."</span>
+                <span class="ref">— সূরা আল-ইমরান: ১৭৩ / বাকারা: ২৬৮</span>
+            </div>
+
+            <div class="healing-note">
+                <strong>💊 প্রেসক্রিপশন:</strong> আপনার এনজাইটি বা টেনশন আসলে শয়তানের দেওয়া একটি ধোঁকা। আল্লাহ যেখানে গ্যারান্টি দিচ্ছেন, সেখানে টেনশন করা মানে আল্লাহর প্ল্যানের ওপর অবিশ্বাস করা। রিল্যাক্স করুন, নিয়ন্ত্রণ আল্লাহর হাতে।
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="rx-card">
+            <span class="problem-badge">⚠️ সমস্যা ০৩</span>
+            <div class="problem-title">পাপের কারণে অপরাধবোধ (Guilt & Shame)</div>
+            
+            <div class="verse-box">
+                <span class="verse-text">"হে আমার বান্দারা, যারা নিজেদের ওপর অবিচার করেছ, তোমরা আল্লাহর রহমত থেকে নিরাশ হয়ো না। নিশ্চয়ই আল্লাহ সব পাপ ক্ষমা করে দেন।"</span>
+                <span class="ref">— সূরা যুমার: ৫৩</span>
+            </div>
+
+            <div class="healing-note">
+                <strong>💊 প্রেসক্রিপশন:</strong> আপনার পাপ যত বড়ই হোক, আল্লাহর দয়া তার চেয়েও বড়। শয়তান চায় আপনি গিল্ট ফিল করে দূরে সরে যান, আর আল্লাহ চান আপনি ফিরে আসুন।
+            </div>
+        </div>
+
+        <div class="rx-card">
+            <span class="problem-badge">⚠️ সমস্যা ০৪</span>
+            <div class="problem-title">মানুষের কটু কথা বা ট্রলিং (Dealing with Hate)</div>
+            
+            <div class="verse-box">
+                <span class="verse-text">"তাদের কথায় আপনি দুঃখ পাবেন না। নিশ্চয়ই সম্মান ও ক্ষমতা কেবল আল্লাহর জন্য।"</span>
+                <span class="ref">— সূরা ইউনুস: ৬৫</span>
+            </div>
+
+            <div class="healing-note">
+                <strong>💊 প্রেসক্রিপশন:</strong> মানুষ আপনাকে জাজ করতে পারে, কিন্তু আপনার ভ্যালু বা সম্মান তাদের হাতে নেই। আপনার সম্মান আসমানের মালিকের হাতে।
+            </div>
+        </div>
+
+        <div class="rx-card">
+            <span class="problem-badge">⚠️ সমস্যা ০৫</span>
+            <div class="problem-title">অসহনীয় মানসিক চাপ ও কষ্ট (Pain & Hardship)</div>
+            
+            <div class="verse-box">
+                <span class="verse-text">"কষ্টের সাথেই তো স্বস্তি আছে। নিশ্চয়ই কষ্টের সাথেই স্বস্তি আছে।"</span>
+                <span class="ref">— সূরা আশ-শরাহ: ৫-৬</span>
+            </div>
+
+            <div class="healing-note">
+                <strong>💊 প্রেসক্রিপশন:</strong> অন্ধকার সুড়ঙ্গের শেষ মাথায় আলো আছেই। আপনার বর্তমান পরিস্থিতি স্থায়ী নয়। আল্লাহ আপনাকে ভেঙে ফেলার জন্য কষ্ট দেননি, বরং আপনাকে গড়ে তোলার জন্য এই পরীক্ষা নিচ্ছেন।
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="rx-card">
+            <span class="problem-badge">⚠️ সমস্যা ০৬</span>
+            <div class="problem-title">জীবনের ওপর নিয়ন্ত্রণ হারানো (Helplessness)</div>
+            
+            <div class="verse-box">
+                <span class="verse-text">"আল্লাহ কোনো আত্মার ওপর তার সাধ্যের অতিরিক্ত বোঝা চাপিয়ে দেন না।"</span>
+                <span class="ref">— সূরা বাকারা: ২৮৬</span>
+            </div>
+
+            <div class="healing-note">
+                <strong>💊 প্রেসক্রিপশন:</strong> এই সমস্যাটি আপনার জীবনে এসেছে মানেই হলো—এটি সহ্য করার সক্ষমতা আল্লাহ আপনার ভেতর আগেই দিয়ে রেখেছেন। আপনি নিজের শক্তির ওপর সন্দেহ করতে পারেন, কিন্তু স্রষ্টার ডিজাইনে ভুল নেই।
+            </div>
+        </div>
+
+        <div class="rx-card">
+            <span class="problem-badge">⚠️ সমস্যা ০৭</span>
+            <div class="problem-title">রাগ ও ক্ষোভ নিয়ন্ত্রণ করতে না পারা (Anger)</div>
+            
+            <div class="verse-box">
+                <span class="verse-text">"...যারা রাগকে সংবরণ করে এবং মানুষকে ক্ষমা করে; আর আল্লাহ সৎকর্মশীলদের ভালোবাসেন।"</span>
+                <span class="ref">— সূরা আল-ইমরান: ১৩৪</span>
+            </div>
+
+            <div class="healing-note">
+                <strong>💊 প্রেসক্রিপশন:</strong> রাগ আগুনের মতো, যা সমস্যার সমাধান করে না বরং সবকিছু পুড়িয়ে দেয়। মানুষকে ক্ষমা করা দুর্বলতা নয়, বরং এটি শক্তিশালী মানসিকতার লক্ষণ। প্রতিশোধ নেওয়ার ক্ষমতা আল্লাহর ওপর ছেড়ে দিন।
+            </div>
+        </div>
+
+        <div class="rx-card">
+            <span class="problem-badge">⚠️ সমস্যা ০৮</span>
+            <div class="problem-title">অন্যের সুখ দেখে জেলাসি (Jealousy)</div>
+            
+            <div class="verse-box">
+                <span class="verse-text">"আর তোমরা আকাঙ্ক্ষা করো না এমন কিছুর, যা দ্বারা আল্লাহ তোমাদের একজনকে অপরের ওপর প্রাধান্য দিয়েছেন।"</span>
+                <span class="ref">— সূরা নিসা: ৩২</span>
+            </div>
+
+            <div class="healing-note">
+                <strong>💊 প্রেসক্রিপশন:</strong> সোশ্যাল মিডিয়ায় অন্যের 'হাইলাইট রিল' দেখে নিজের জীবনকে তুচ্ছ ভাববেন না। অন্যের যা আছে তা আপনার জন্য কল্যাণকর নাও হতে পারে। আপনার জন্য যা বরাদ্দ, তা নিখুঁত সময়ে আপনার কাছেই আসবে।
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="rx-card">
+            <span class="problem-badge">⚠️ সমস্যা ০৯</span>
+            <div class="problem-title">সিদ্ধান্তহীনতা বা বিভ্রান্তি (Confusion)</div>
+            
+            <div class="verse-box">
+                <span class="verse-text">"অতঃপর যখন তুমি কোনো সংকল্প করবে, তখন আল্লাহর ওপর ভরসা করো। নিশ্চয়ই আল্লাহ তাঁর ওপর ভরসাকারীদের ভালোবাসেন।"</span>
+                <span class="ref">— সূরা আলে-ইমরান: ১৫৯</span>
+            </div>
+
+            <div class="healing-note">
+                <strong>💊 প্রেসক্রিপশন:</strong> অতিরিক্ত চিন্তা (Overthinking) আপনাকে পঙ্গু করে দেয়। বুদ্ধি খাটিয়ে সিদ্ধান্ত নিন, এরপর ফলাফল আল্লাহর হাতে ছেড়ে দিন। মুমিনের কোনো লস নেই।
+            </div>
+        </div>
+
+        <div class="rx-card">
+            <span class="problem-badge">⚠️ সমস্যা ১০</span>
+            <div class="problem-title">একাকীত্ব বা কেউ আমাকে বোঝে না (Loneliness)</div>
+            
+            <div class="verse-box">
+                <span class="verse-text">"আমি মানুষের গর্দানের ধমনীর (Jugular Vein) চেয়েও বেশি নিকটে।"</span>
+                <span class="ref">— সূরা ক্বাফ: ১৬</span>
+            </div>
+
+            <div class="healing-note">
+                <strong>💊 প্রেসক্রিপশন:</strong> পৃথিবীর সবচেয়ে আপন মানুষটিও আপনার মনের সব কথা বোঝে না, কিন্তু আল্লাহ বোঝেন। আপনার নিঃশ্বাসের চেয়েও কাছে যিনি আছেন, তাঁর সাথে কথা বলুন (দুআ)। এই একাকীত্ব আসলে আল্লাহর সাথে একান্ত প্রেম করার সুযোগ।
+            </div>
+        </div>
+
+        <div style="background: #f0f4f4; padding: 20px; text-align: center; border-radius: 8px; margin-top: 40px;">
+            <h3 style="color: var(--primary); margin-top:0;">শেষ কথা</h3>
+            <p>"ফার্মেসির ওষুধ হয়তো আপনার মাথাব্যথা কমাবে, কিন্তু কুরআনের এই প্রেসক্রিপশন আপনার হৃদয়ের রক্তক্ষরণ বন্ধ করবে। যখনই মন খারাপ হবে, এই পিডিএফটি খুলবেন। নিজের রুহের চিকিৎসা নিজেই করবেন।"</p>
+            <p><strong>আল্লাহ আমাদের কলবকে প্রশান্ত করুন। আমিন।</strong></p>
+        </div>
+
+        <div class="footer">
+            <div style="font-weight: bold; color: var(--primary); font-size: 1.1em;">ইহতিশামুল হক নাঈম</div>
+            <div>AI Engineer & Islamic Scholar</div>
+            <div class="social-links" style="margin-top: 10px;">
+                <a href="https://www.facebook.com/naeemazhar2" target="_blank">Facebook</a> • 
+                <a href="https://www.youtube.com/@IHTISHAMUL" target="_blank">YouTube</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
